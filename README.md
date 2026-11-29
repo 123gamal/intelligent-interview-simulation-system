@@ -65,10 +65,13 @@ The [diagrams](diagrams/) folder contains:
 
 This repository is prepared as a professional portfolio presentation for IISS, making the project easy to review by recruiters, academic evaluators, and technical collaborators.
 
-Maintained by [Serag Mahmoud](https://github.com/SeragMahmoud).
+## Project Video Demo
 
 
-## Screenshots
+https://github.com/user-attachments/assets/8a149e62-96a3-468b-b6c3-72226d3f6d27
+
+
+
 
 <!-- Add representative project screenshots here. -->
 
